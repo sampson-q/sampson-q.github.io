@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CTF Writeups &mdash; SAMPSON QUARMY, SOKPOLI (@_0&times;h4sh)</title>
+  <meta name="description" content="CTF walkthroughs and box notes by SAMPSON QUARMY, SOKPOLI across Ulfr Labs (NESTCON) and echoCTF.">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="theme-ctf">
+  <div class="wrap">
+    <nav class="topbar" aria-label="Primary">
+      <a class="brand" href="../index.html">SAMPSON QUARMY, SOKPOLI <span class="handle">/@_0&times;h4sh</span></a>
+      <div class="nav-links">
+        <a href="../index.html">Overview</a>
+        <a href="../security/index.html">Security</a>
+        <a href="../engineering/index.html">Engineering</a>
+        <a href="index.html" aria-current="page">CTFs</a>
+      </div>
+    </nav>
+
+    <header class="intro">
+      <div class="eyebrow">CTF Archive &middot; <span class="handle">@_0&times;h4sh</span></div>
+      <h1>CTF Writeups</h1>
+      <p class="lead">
+        Machine walkthroughs and enumeration notes from lab and competition environments.
+        All writeups render here directly; source files and raw scan artifacts live in the
+        <a href="https://github.com/sampson-q/ctfs" target="_blank" rel="noopener">ctfs repository</a>.
+      </p>
+      <div class="meta-row">
+        <a href="../security/index.html">&larr; Security Portfolio</a>
+        <a href="../security/index.html#ctfs">Inline view inside Security</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="filter-row" aria-label="Filter by platform">
+        <button class="filter-btn active" type="button" data-filter="all">All (4)</button>
+        <button class="filter-btn" type="button" data-filter="nestcon">Ulfr Labs / NESTCON (2)</button>
+        <button class="filter-btn" type="button" data-filter="echoctf">echoCTF (2)</button>
+      </div>
+
+      <div class="item-list">
+        <div class="item-row" data-platform="nestcon">
+          <div class="item-top">
+            <a class="item-title" href="nestcon/netghost/index.html">NetGhost</a>
+            <span class="item-meta">Ulfr Labs (NESTCON) &middot; Easy &middot; Linux</span>
+          </div>
+          <p class="item-body">
+            <code>ffuf</code> web fuzzing, <code>robots.txt</code> path disclosure, exposed backup credentials for
+            <code>netadmin</code>, and root escalation by passing a Lua NSE script to an SUID <code>nmap-helper</code> wrapper.
+          </p>
+          <div class="tag-row">
+            <span class="tag">ffuf</span>
+            <span class="tag">robots.txt</span>
+            <span class="tag">ssh</span>
+            <span class="tag">suid</span>
+            <span class="tag">nmap-nse</span>
+          </div>
+          <div class="item-links">
+            <a href="nestcon/netghost/index.html">Read writeup</a>
+            <a href="nestcon/netghost/netghost-walkthrough.pdf" target="_blank" rel="noopener">Walkthrough PDF</a>
+          </div>
+        </div>
+
+        <div class="item-row" data-platform="nestcon">
+          <div class="item-top">
+            <a class="item-title" href="nestcon/phantom/index.html">Phantom</a>
+            <span class="item-meta">Ulfr Labs (NESTCON) &middot; Easy &middot; Linux</span>
+          </div>
+          <p class="item-body">
+            Internal WHOIS record enumeration on port 43, Dovecot POP3/IMAP mailbox access, SSH foothold,
+            and root shell via an unescaped <code>eval</code> loop in <code>/opt/mail-processor.sh</code>.
+          </p>
+          <div class="tag-row">
+            <span class="tag">whois</span>
+            <span class="tag">imap/pop3</span>
+            <span class="tag">mail-eval</span>
+            <span class="tag">suid-bash</span>
+          </div>
+          <div class="item-links">
+            <a href="nestcon/phantom/index.html">Read writeup</a>
+            <a href="nestcon/phantom/phantom-walkthrough.pdf" target="_blank" rel="noopener">Walkthrough PDF</a>
+          </div>
+        </div>
+
+        <div class="item-row" data-platform="echoctf">
+          <div class="item-top">
+            <a class="item-title" href="echoctf/alister/index.html">Alister</a>
+            <span class="item-meta">echoCTF &middot; Intermediate &middot; Linux</span>
+          </div>
+          <p class="item-body">
+            RustScan and Nmap service discovery on ports 1337 and 5244, accessing uploaded files across an
+            unauthenticated listing, PHP web shell upload, and ELF reverse shell execution.
+          </p>
+          <div class="tag-row">
+            <span class="tag">rustscan</span>
+            <span class="tag">file-upload</span>
+            <span class="tag">webshell</span>
+            <span class="tag">msfvenom</span>
+          </div>
+          <div class="item-links">
+            <a href="echoctf/alister/index.html">Read writeup</a>
+          </div>
+        </div>
+
+        <div class="item-row" data-platform="echoctf">
+          <div class="item-top">
+            <a class="item-title" href="echoctf/drifter/index.html">Drifter</a>
+            <span class="item-meta">echoCTF &middot; Linux &middot; Node.js</span>
+          </div>
+          <p class="item-body">
+            Command injection via the <code>vmname</code> parameter on an Express <code>/add</code> endpoint,
+            followed by root escalation through <code>sudo SETENV</code> and <code>NODE_OPTIONS="--require ..."</code>.
+          </p>
+          <div class="tag-row">
+            <span class="tag">express</span>
+            <span class="tag">cmd-injection</span>
+            <span class="tag">sudo-setenv</span>
+            <span class="tag">node-options</span>
+          </div>
+          <div class="item-links">
+            <a href="echoctf/drifter/index.html">Read writeup</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <span>SAMPSON QUARMY, SOKPOLI &middot; <span class="handle">_0&times;h4sh</span></span>
+      <div class="footer-links">
+        <a href="../security/index.html">Security Portfolio</a>
+        <a href="../engineering/index.html">Engineering Portfolio</a>
+        <a href="../index.html">Overview</a>
+      </div>
+    </footer>
+  </div>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>
