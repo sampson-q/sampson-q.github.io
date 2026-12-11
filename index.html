@@ -10,28 +10,32 @@
 <body>
   <div class="wrap">
     <nav class="topbar" aria-label="Primary">
-      <a class="brand" href="index.html">SAMPSON QUARMY, SOKPOLI</a>
+      <a class="brand" href="index.html">~/sampson-q</a>
       <div class="nav-links">
         <a href="index.html" aria-current="page">Overview</a>
         <a href="security/index.html">Security</a>
         <a href="engineering/index.html">Engineering</a>
-        <a href="ctfs/index.html">CTFs</a>
       </div>
     </nav>
 
     <header class="intro">
-      <div class="eyebrow">Accra, Ghana &middot; B.Tech Computer Science &middot; MSc Cybersecurity and Digital Forensics (In Progress)</div>
+      <div class="eyebrow">Accra, Ghana &middot; MSc Cybersecurity and Digital Forensics (In Progress)</div>
       <h1>SAMPSON QUARMY, SOKPOLI</h1>
       <p class="lead">
-        Secure software engineer and penetration tester building the systems, networking, and Active Directory
-        foundations for red teaming. I build production web applications, research detection evasion, and publish CTF writeups.
+        Offensive security researcher and penetration tester on the path to red teaming, backed by a software engineering foundation. I focus on Active Directory attack paths, evasion-aware detection research, and digital forensics&mdash;leveraging my development background to build custom security tooling, audit web applications, and publish technical research.
       </p>
-      <div class="meta-row">
-        <a href="mailto:quarmysokpoli@gmail.com">quarmysokpoli@gmail.com</a>
-        <a href="https://github.com/sampson-q" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://gitlab.com/sampson-q" target="_blank" rel="noopener">GitLab</a>
-        <a href="https://www.linkedin.com/in/sampson-quarmy-sokpoli-254629202/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://tryhackme.com/p/0xh4sh" target="_blank" rel="noopener">TryHackMe</a>
+      <div class="hero-actions">
+        <a class="btn-primary" href="mailto:quarmysokpoli@gmail.com?subject=Inquiry%20%E2%80%94%20Security%20%2F%20Engineering">Get in Touch</a>
+      </div>
+      <div class="profile-links">
+        <span class="profile-label">Connect &amp; Profiles</span>
+        <div class="profile-row">
+          <a class="profile-pill" href="mailto:quarmysokpoli@gmail.com">quarmysokpoli@gmail.com</a>
+          <a class="profile-pill" href="https://github.com/sampson-q" target="_blank" rel="noopener">GitHub</a>
+          <a class="profile-pill" href="https://gitlab.com/sampson-q" target="_blank" rel="noopener">GitLab</a>
+          <a class="profile-pill" href="https://www.linkedin.com/in/sampson-quarmy-sokpoli-254629202/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="profile-pill" href="https://tryhackme.com/p/0xh4sh" target="_blank" rel="noopener">TryHackMe</a>
+        </div>
       </div>
     </header>
 
@@ -63,50 +67,51 @@
       </div>
 
       <section>
-        <h2>Recent CTF Writeups</h2>
+        <h2>Selected Research &amp; Projects</h2>
         <div class="item-list">
           <div class="item-row">
             <div class="item-top">
-              <a class="item-title" href="ctfs/nestcon/netghost/index.html">NetGhost &mdash; Ulfr Labs (NESTCON)</a>
-              <span class="item-meta">Easy &middot; Linux</span>
+              <a class="item-title" href="security/index.html">Open-Source SIEM Detection of Active Directory Privilege Escalation</a>
+              <span class="item-meta">In Progress &middot; Active Directory &middot; Sysmon &middot; Wazuh</span>
             </div>
             <p class="item-body">
-              Web directory fuzzing, exposed backup credentials, and root escalation through an SUID Nmap wrapper using an NSE script.
+              Controlled lab evaluation measuring how native Windows auditing, Sysmon, and Wazuh detect Kerberoasting, DCSync, Golden Ticket, and Silver Ticket activity across default rules, tuned rules, and built-in evasion variants.
             </p>
           </div>
 
           <div class="item-row">
             <div class="item-top">
-              <a class="item-title" href="ctfs/nestcon/phantom/index.html">Phantom &mdash; Ulfr Labs (NESTCON)</a>
-              <span class="item-meta">Easy &middot; Linux</span>
+              <a class="item-title" href="https://github.com/sampson-q/whatsapp-chat-forensics" target="_blank" rel="noopener">WhatsApp Chat Forensics</a>
+              <span class="item-meta">Digital Forensics &middot; JavaScript</span>
             </div>
             <p class="item-body">
-              Internal WHOIS metadata leak, POP3/IMAP mailbox access, and root privilege escalation via an unsanitized mail-processing script.
+              Browser-based utility for loading WhatsApp chat exports, parsing messages locally, and inspecting conversation artifacts from backup files.
             </p>
           </div>
 
           <div class="item-row">
             <div class="item-top">
-              <a class="item-title" href="ctfs/echoctf/alister/index.html">Alister &mdash; echoCTF</a>
-              <span class="item-meta">Intermediate &middot; Linux</span>
+              <a class="item-title" href="https://github.com/sampson-q/wpt-mode" target="_blank" rel="noopener">wpt-mode</a>
+              <span class="item-meta">Python CLI &middot; Wireless Auditing</span>
             </div>
             <p class="item-body">
-              Cross-port file exposure between ports 5244 and 1337, PHP web shell upload, and ELF reverse shell execution.
+              Python CLI helper automating wireless interface switching between monitor and managed modes via ip, iw, and nmcli with automated network rescanning.
             </p>
           </div>
 
           <div class="item-row">
             <div class="item-top">
-              <a class="item-title" href="ctfs/echoctf/drifter/index.html">Drifter &mdash; echoCTF</a>
-              <span class="item-meta">Linux &middot; Node.js</span>
+              <a class="item-title" href="https://github.com/sampson-q/rep-cords" target="_blank" rel="noopener">rep-cords</a>
+              <span class="item-meta">PHP &middot; MySQL &middot; Production</span>
             </div>
             <p class="item-body">
-              Command injection on an Express endpoint followed by root escalation via sudo SETENV and NODE_OPTIONS preloading.
+              Web-based class and attendance record-keeping platform built as Lead Developer for course representatives at Accra Technical University with authentication and PDF reporting.
             </p>
           </div>
         </div>
         <div class="item-links" style="margin-top: 1rem;">
-          <a href="ctfs/index.html">All CTF writeups &rarr;</a>
+          <a href="security/index.html">Explore full security &amp; engineering work &rarr;</a>
+          <a href="engineering/index.html">Engineering portfolio &rarr;</a>
         </div>
       </section>
     </main>
@@ -116,7 +121,6 @@
       <div class="footer-links">
         <a href="security/index.html">Security</a>
         <a href="engineering/index.html">Engineering</a>
-        <a href="ctfs/index.html">CTFs</a>
         <a href="mailto:quarmysokpoli@gmail.com">Email</a>
       </div>
     </footer>

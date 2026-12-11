@@ -80,9 +80,9 @@ a:hover {
 
 .brand {
   font-family: var(--mono);
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-muted);
   letter-spacing: -0.01em;
 }
 
@@ -178,6 +178,82 @@ h1 {
 
 .meta-row a:hover {
   color: var(--accent);
+}
+
+/* Hero actions and profile links */
+.hero-actions {
+  margin-top: 1.25rem;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.btn-primary:hover {
+  background: rgba(122, 162, 247, 0.2);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+body.theme-security .btn-primary:hover {
+  background: rgba(224, 108, 117, 0.18);
+}
+
+body.theme-engineering .btn-primary:hover {
+  background: rgba(97, 175, 239, 0.18);
+}
+
+.profile-links {
+  margin-top: 1.15rem;
+}
+
+.profile-label {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+
+.profile-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.profile-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  line-height: 1.2;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.profile-pill:hover {
+  color: var(--text);
+  border-color: var(--accent);
+  background: var(--surface-alt);
+  text-decoration: none;
+  transform: translateY(-1px);
 }
 
 /* Sub-tabs inside Security / Engineering */
